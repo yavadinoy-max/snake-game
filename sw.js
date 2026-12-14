@@ -1,4 +1,4 @@
-﻿const CACHE_NAME = 'snake-neon-v2';
+﻿const CACHE_NAME = 'snake-neon-v3';
 const ASSETS = [
   './',
   './snake.html',
@@ -38,4 +38,5 @@ self.addEventListener('fetch', (event) => {
     })
   );
 });
+
 
